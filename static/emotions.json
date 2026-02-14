@@ -1,0 +1,113 @@
+{
+    "Красный сегмент (Мы страдаем - We're Hurting)": [
+        {"emotion": "Горе (Grief)", "icon": "fas fa-sad-tear"},
+        {"emotion": "Печаль (Sadness)", "icon": "fas fa-frown"},
+        {"emotion": "Отчаяние (Despair)", "icon": "fas fa-meh-rolling-eyes"},
+        {"emotion": "Безнадежность (Hopelessness)", "icon": "fas fa-exclamation-triangle"},
+        {"emotion": "Мучение (Anguish)", "icon": "fas fa-tired"}
+    ],
+    "Желтый сегмент (Вещи не такие, какими кажутся - Things Aren't What They Seem)": [
+        {"emotion": "Ирония (Irony)", "icon": "fas fa-smirk"},
+        {"emotion": "Сарказм (Sarcasm)", "icon": "fas fa-grin-tongue"},
+        {"emotion": "Когнитивный диссонанс (Cognitive Dissonance)", "icon": "fas fa-brain"},
+        {"emotion": "Ностальгия (Nostalgia)", "icon": "fas fa-hourglass-half"},
+        {"emotion": "Горькая радость (Bittersweetness)", "icon": "fas fa-grin"},
+        {"emotion": "Забавление (Amusement)", "icon": "fas fa-laugh"}
+    ],
+    "Синий сегмент (Мы на это не влияем - It's Beyond Us)": [
+        {"emotion": "Удивление (Surprise)", "icon": "fas fa-surprise"},
+        {"emotion": "Интерес (Interest)", "icon": "fas fa-lightbulb"},
+        {"emotion": "Любопытство (Curiosity)", "icon": "fas fa-search"},
+        {"emotion": "Замешательство (Confusion)", "icon": "fas fa-question"},
+        {"emotion": "Чудо (Wonder)", "icon": "fas fa-magic"},
+        {"emotion": "Трепет (Awe)", "icon": "fas fa-star-struck"}
+    ],
+    "Светло-фиолетовый сегмент (Вещи идут не по плану - Things Don't Go As Planned)": [
+        {"emotion": "Фрустрация (Frustration)", "icon": "fas fa-angry"},
+        {"emotion": "Смирение (Resignation)", "icon": "fas fa-hands"},
+        {"emotion": "Уныние (Discouragement)", "icon": "fas fa-thumbs-down"},
+        {"emotion": "Сожаление (Regret)", "icon": "fas fa-undo"},
+        {"emotion": "Ожидания (Expectations)", "icon": "fas fa-hourglass-start"},
+        {"emotion": "Разочарование (Disappointment)", "icon": "fas fa-frown-open"},
+        {"emotion": "Скука (Boredom)", "icon": "fas fa-meh"}
+    ],
+    "Светло-зеленый сегмент (Сравниваем - We Compare)": [
+        {"emotion": "Радость за другого (Freudenfreude)", "icon": "fas fa-smile"},
+        {"emotion": "Злорадство (Schadenfreude)", "icon": "fas fa-grin-beam"},
+        {"emotion": "Обида (Resentment)", "icon": "fas fa-grimace"},
+        {"emotion": "Ревность (Jealousy)", "icon": "fas fa-eye"},
+        {"emotion": "Зависть (Envy)", "icon": "fas fa-money-bill-wave"},
+        {"emotion": "Почтение (Reverence)", "icon": "fas fa-pray"},
+        {"emotion": "Восхищение (Admiration)", "icon": "fas fa-grin-stars"}
+    ],
+    "Голубой сегмент (Вещи неопределенные или слишком сложные - Things are Uncertain or Too Much)": [
+        {"emotion": "Уязвимость (Vulnerability)", "icon": "fas fa-heart"},
+        {"emotion": "Страх (Fear)", "icon": "fas fa-exclamation"},
+        {"emotion": "Тревога (Dread)", "icon": "fas fa-cloud"},
+        {"emotion": "Волнение (Excitement)", "icon": "fas fa-grin-squint-tears"},
+        {"emotion": "Избегание (Avoidance)", "icon": "fas fa-ban"},
+        {"emotion": "Тревога (Worry)", "icon": "fas fa-exclamation-circle"},
+        {"emotion": "Тревожность (Anxiety)", "icon": "fas fa-exclamation-triangle"},
+        {"emotion": "Перегрузка (Overwhelm)", "icon": "fas fa-water"},
+        {"emotion": "Стресс (Stress)", "icon": "fas fa-bolt"}
+    ],
+    "Темно-фиолетовый сегмент (Мы самооцениваем себя - To Self-Assess)": [
+        {"emotion": "Смирение (Humility)", "icon": "fas fa-hand-holding-heart"},
+        {"emotion": "Гордость (Pride)", "icon": "fas fa-crown"},
+        {"emotion": "Высокомерие (Hubris)", "icon": "fas fa-arrow-up"}
+    ],
+    "Светло-оранжевый сегмент (Чувствуем себя обиженными - We Feel Wronged)": [
+        {"emotion": "Гнев (Anger)", "icon": "fas fa-bomb"},
+        {"emotion": "Презрение (Contempt)", "icon": "fas fa-trash"},
+        {"emotion": "Отвращение (Disgust)", "icon": "fas fa-skull-crossbones"},
+        {"emotion": "Дегуманизация (Dehumanization)", "icon": "fas fa-user-slash"},
+        {"emotion": "Ненависть (Hate)", "icon": "fas fa-heart-broken"},
+        {"emotion": "Самоправедность (Self-Righteousness)", "icon": "fas fa-gavel"}
+    ],
+    "Темно-желтый сегмент (Жизнь прекрасна - Life is Good)": [
+        {"emotion": "Радость (Joy)", "icon": "fas fa-sun"},
+        {"emotion": "Счастье (Happiness)", "icon": "fas fa-smile-beam"},
+        {"emotion": "Спокойствие (Calm)", "icon": "fas fa-water"},
+        {"emotion": "Удовлетворение (Contentment)", "icon": "fas fa-cookie-bite"},
+        {"emotion": "Благодарность (Gratitude)", "icon": "fas fa-heart"},
+        {"emotion": "Предчувствие радости (Foreboding Joy)", "icon": "fas fa-cloud-sun"},
+        {"emotion": "Облегчение (Relief)", "icon": "fas fa-smile"},
+        {"emotion": "Безмятежность (Tranquility)", "icon": "fas fa-peace"}
+    ],
+    "Зеленый сегмент (Сердце открыто - The Heart is Open)": [
+        {"emotion": "Любовь (Love)", "icon": "fas fa-heart"},
+        {"emotion": "Отсутствие любви (Lovelessness)", "icon": "fas fa-heart-crack"},
+        {"emotion": "Разбитое сердце (Heartbreak)", "icon": "fas fa-heart-broken"},
+        {"emotion": "Доверие (Trust)", "icon": "fas fa-handshake"},
+        {"emotion": "Доверие к себе (Self-Trust)", "icon": "fas fa-user-check"},
+        {"emotion": "Предательство (Betrayal)", "icon": "fas fa-user-slash"},
+        {"emotion": "Оборона (Defensiveness)", "icon": "fas fa-shield-alt"},
+        {"emotion": "Переполнение (Flooding)", "icon": "fas fa-tint"},
+        {"emotion": "Боль (Hurt)", "icon": "fas fa-band-aid"}
+    ],
+    "Светло-голубой сегмент (Ищем связь - We Search for Connection)": [
+        {"emotion": "Принадлежность (Belonging)", "icon": "fas fa-users"},
+        {"emotion": "Привязанность (Fitting In)", "icon": "fas fa-user-friends"},
+        {"emotion": "Связь (Connection)", "icon": "fas fa-link"},
+        {"emotion": "Дисконнект (Disconnection)", "icon": "fas fa-unlink"},
+        {"emotion": "Небезопасность (Insecurity)", "icon": "fas fa-lock"},
+        {"emotion": "Невидимость (Invisibility)", "icon": "fas fa-eye-slash"},
+        {"emotion": "Одиночество (Loneliness)", "icon": "fas fa-user-alt-slash"}
+    ],
+    "Фиолетовый сегмент (Мы не достигаем цели - We Fall Short)": [
+        {"emotion": "Сравнительные страдания (Comparative Suffering)", "icon": "fas fa-balance-scale"},
+        {"emotion": "Стыд (Shame)", "icon": "fas fa-flushed"},
+        {"emotion": "Перфекционизм (Perfectionism)", "icon": "fas fa-check-circle"},
+        {"emotion": "Самосострадание (Self-Compassion)", "icon": "fas fa-hand-holding-heart"},
+        {"emotion": "Вина (Guilt)", "icon": "fas fa-gavel"},
+        {"emotion": "Унижение (Humiliation)", "icon": "fas fa-meh-blank"},
+        {"emotion": "Смущение (Embarrassment)", "icon": "fas fa-blush"}
+    ],
+    "Светло-розовый сегмент (С другими - With Others)": [
+        {"emotion": "Жалость (Pity)", "icon": "fas fa-sad-cry"},
+        {"emotion": "Сострадание (Compassion)", "icon": "fas fa-hand-holding-heart"},
+        {"emotion": "Эмпатия (Empathy)", "icon": "fas fa-handshake"},
+        {"emotion": "Симпатия (Sympathy)", "icon": "fas fa-hand-holding"},
+        {"emotion": "Границы (Boundaries)", "icon": "fas fa-border-all"}
+    ]
+}
